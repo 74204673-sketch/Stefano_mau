@@ -1,1 +1,2 @@
 print("RAMA1- Registro de usuario")
+Texto combinado rama1 y rama2
